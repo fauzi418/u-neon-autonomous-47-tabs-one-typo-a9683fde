@@ -6,9 +6,8 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "One typo needed 47 tabs because the first corrected 'teh,' "
-    "the next 45 formed a committee to audit the correction, "
-    "and the last one is still buffering my apology."
+    "The typo was 'recieve.' Tab 1 fixed it; tabs 2–46 are my "
+    "resignation letter, spell-checked 45 times."
 )
 
 
